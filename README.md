@@ -22,6 +22,14 @@ https://erpui.netlify.app/
 Username:  wipro@gmail.com
 Password:  123 
 
+### YouTube
+
+[Adroid Cloud ERP YouTube Channel](https://www.youtube.com/@adroidclouderp8240)
+
+### ERP Diagram
+
+<img src="./bibinprathap-ERP-diagram.png" alt="ERP diagram" />
+
 Website 
 https://erpui.netlify.app/
  
